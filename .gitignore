@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Native build output
+native/build/
+*.obj
+*.exp
+*.lib
+*.exe
+*.dll
+
+# Logitech firmware / extracted binaries (proprietary - do not publish)
+extracted_dfu/
+*.bin
+*.exe.firmware
+
+# Local user files
+G305 Low Debounce.lnk
+g305_settings.json
+*.tmp
