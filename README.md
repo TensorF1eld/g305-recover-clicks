@@ -23,8 +23,8 @@ Honest latency note: a recovered click arrives about 5.5-9 ms after the physical
 ## Install
 
 ```powershell
-git clone https://github.com/TensorF1eld/g305-low-debounce.git
-cd g305-low-debounce
+git clone https://github.com/TensorF1eld/g305-recover-clicks.git
+cd g305-recover-clicks
 python -m pip install -r requirements.txt
 ```
 
